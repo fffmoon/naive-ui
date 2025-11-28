@@ -319,6 +319,13 @@ export function createComponentMenuOptions({ lang, theme }) {
           enSuffix: true,
           path: '/float-button',
           isNew: true
+        },
+        {
+          en: 'Organization Chart',
+          zh: '组织结构',
+          enSuffix: true,
+          path: '/organization-chart',
+          isNew: true
         }
       ]
     }),

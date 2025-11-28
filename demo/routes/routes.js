@@ -1014,6 +1014,11 @@ export const zhComponentRoutes = [
       import('../../src/float-button/demos/zhCN/index.demo-entry.md')
   },
   {
+    path: 'organization-chart',
+    component: () =>
+      import('../../src/organization-chart/demos/zhCN/index.demo-entry.md')
+  },
+  {
     path: 'highlight',
     component: () =>
       import('../../src/highlight/demos/zhCN/index.demo-entry.md')
